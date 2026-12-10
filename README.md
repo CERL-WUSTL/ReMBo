@@ -14,7 +14,7 @@ The mechanism can be trained on top of three multi-agent RL algorithms: **MA-TD3
 ## Installation
 
 ```bash
-git clone https://github.com/bengisug/ReMBo.git
+git clone https://github.com/CERL-WUSTL/ReMBo.git
 cd ReMBo
 pip install -r requirements.txt
 pip install -e .
